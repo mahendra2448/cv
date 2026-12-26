@@ -24,7 +24,7 @@ export const RESUME_DATA = {
   avatarUrl: "https://lh3.googleusercontent.com/a/ACg8ocLL0VCxeOBKVdUSSKWXhNq-4SCw2nUpWnaHiyTeXGpqHDuYsfY=s576-c-no",
   personalWebsiteUrl: "https://mahendra.syathi.id",
   contact: {
-    email: "ndra@tuta.io",
+    email: "mahendra@syathi.id",
     tel: "+6285718199951",
     social: [
       {
